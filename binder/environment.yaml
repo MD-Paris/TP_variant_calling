@@ -55,4 +55,4 @@ dependencies:
   - subread=2.0.6
   - ensembl-vep
   # vardict pour variant calling somatique faible MAF
-  - vardict
+  - vardict=2019.06.04
